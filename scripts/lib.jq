@@ -1,5 +1,5 @@
-# Shared jq library: backend classification, OpenVINO parsing, window bucketing.
-# Single source of truth for aggregate.sh. Pure functions, no I/O.
+# Shared jq library: backend classification, OpenVINO parsing, window bucketing, release merge.
+# Single source of truth for aggregate.sh and collect-releases.sh. Pure functions, no I/O.
 
 def boundary: "2026-03-13";
 
@@ -53,3 +53,10 @@ def window_start($last; $n): (epoch($last[0:10]) - ($n - 1) * 86400) | todate[0:
 def windows($recs; $last):
   window_days | map_values(window_start($last; .) as $c
     | [ $recs[] | select(.published_at[0:10] >= $c) | .downloads ] | add // 0);
+
+# Merge a fresh API fetch into the stored releases, keyed by tag_name. A fetched release replaces
+# its stored copy (newer counts); a stored release missing from the fetch is kept as it is.
+# Order: the fetch (newest first), then the kept releases in their stored order.
+def merge_releases($old; $new):
+  ($new | map({key: .tag_name, value: true}) | from_entries) as $seen
+  | $new + ($old | map(select($seen[.tag_name] | not)));

@@ -77,6 +77,11 @@ check "trend rows nonneg"                  '.openvino.trend | all(.linux >= 0 an
 check "trend has rows"                     '(.openvino.trend | length) >= 1'
 check "trend dates within 60d"             '.openvino.trend | all(.date >= "2026-04-30")'
 
+# Collector merge (scripts/collect-releases.sh). Literal inputs; the metrics file is not used.
+check "merge: fetched replaces, missing kept" 'include "lib"; merge_releases([{tag_name:"b1",n:1},{tag_name:"b0",n:5}]; [{tag_name:"b2",n:9},{tag_name:"b1",n:2}]) == [{tag_name:"b2",n:9},{tag_name:"b1",n:2},{tag_name:"b0",n:5}]'
+check "merge: empty store = the fetch"     'include "lib"; merge_releases([]; [{tag_name:"b1",n:2}]) == [{tag_name:"b1",n:2}]'
+check "merge: empty fetch keeps the store" 'include "lib"; merge_releases([{tag_name:"b1",n:1}]; []) == [{tag_name:"b1",n:1}]'
+
 echo "---"
 echo "pass=$pass fail=$fail"
 [ "$fail" -eq 0 ]
