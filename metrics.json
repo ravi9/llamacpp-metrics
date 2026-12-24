@@ -3,102 +3,102 @@
     {
       "name": "CUDA",
       "windows": {
-        "day": 23880,
-        "m3": 7467678,
-        "m6": 10499355,
-        "month": 2771080,
-        "month2": 5169228,
-        "week": 570094,
-        "week2": 1180807
+        "day": 28679,
+        "m3": 7578606,
+        "m6": 10629439,
+        "month": 2834833,
+        "month2": 5257830,
+        "week": 540103,
+        "week2": 1228697
       }
     },
     {
       "name": "Vulkan",
       "windows": {
-        "day": 7105,
-        "m3": 2451931,
-        "m6": 3676105,
-        "month": 887441,
-        "month2": 1726053,
-        "week": 165262,
-        "week2": 358647
+        "day": 8228,
+        "m3": 2496192,
+        "m6": 3723313,
+        "month": 912432,
+        "month2": 1758469,
+        "week": 158204,
+        "week2": 380034
       }
     },
     {
       "name": "CPU",
       "windows": {
-        "day": 11333,
-        "m3": 3499726,
-        "m6": 5433849,
-        "month": 1321450,
-        "month2": 2544578,
-        "week": 222827,
-        "week2": 544888
+        "day": 11833,
+        "m3": 3571640,
+        "m6": 5513784,
+        "month": 1368515,
+        "month2": 2605467,
+        "week": 211665,
+        "week2": 586410
       }
     },
     {
       "name": "ROCm/HIP",
       "windows": {
-        "day": 387,
-        "m3": 247999,
-        "m6": 515331,
-        "month": 81374,
-        "month2": 157179,
-        "week": 12930,
-        "week2": 29319
+        "day": 411,
+        "m3": 247600,
+        "m6": 515792,
+        "month": 81141,
+        "month2": 156944,
+        "week": 10778,
+        "week2": 28487
       }
     },
     {
       "name": "SYCL",
       "windows": {
-        "day": 555,
-        "m3": 231246,
-        "m6": 516827,
-        "month": 66244,
-        "month2": 142118,
-        "week": 12940,
-        "week2": 24822
+        "day": 506,
+        "m3": 230522,
+        "m6": 516681,
+        "month": 66051,
+        "month2": 141815,
+        "week": 10724,
+        "week2": 24321
       }
     },
     {
       "name": "OpenVINO",
       "windows": {
-        "day": 455,
-        "m3": 135076,
-        "m6": 331103,
-        "month": 41641,
-        "month2": 92622,
-        "week": 8014,
-        "week2": 15738
+        "day": 362,
+        "m3": 134565,
+        "m6": 330909,
+        "month": 41576,
+        "month2": 92533,
+        "week": 7045,
+        "week2": 15448
       }
     },
     {
       "name": "Metal",
       "windows": {
-        "day": 2118,
-        "m3": 631852,
-        "m6": 1003718,
-        "month": 230075,
-        "month2": 412261,
-        "week": 44207,
-        "week2": 91556
+        "day": 2198,
+        "m3": 640536,
+        "m6": 1016518,
+        "month": 236011,
+        "month2": 421356,
+        "week": 42894,
+        "week2": 96940
       }
     },
     {
       "name": "Adreno",
       "windows": {
-        "day": 144,
-        "m3": 62932,
-        "m6": 155944,
-        "month": 18282,
-        "month2": 38822,
-        "week": 3477,
-        "week2": 6677
+        "day": 143,
+        "m3": 62593,
+        "m6": 155732,
+        "month": 18131,
+        "month2": 38672,
+        "week": 3043,
+        "week2": 6394
       }
     }
   ],
   "boundary_date": "2026-03-13",
-  "last_compiled": "2026-12-23T11:28:38Z",
+  "last_compiled": "2026-12-24T11:28:31Z",
   "openvino": {
     "builds": [
       {
@@ -604,12 +604,12 @@
       {
         "build": "b10077",
         "by_os": {
-          "ubuntu": 71,
+          "ubuntu": 72,
           "windows": 91
         },
         "ov_version": "2026.2.1",
         "published_at": "2026-07-21",
-        "total": 162
+        "total": 163
       },
       {
         "build": "b10078",
@@ -2831,12 +2831,12 @@
       {
         "build": "b10470",
         "by_os": {
-          "ubuntu": 257,
-          "windows": 306
+          "ubuntu": 259,
+          "windows": 308
         },
         "ov_version": "2026.2.1",
         "published_at": "2026-08-17",
-        "total": 563
+        "total": 567
       },
       {
         "build": "b10472",
@@ -2861,12 +2861,12 @@
       {
         "build": "b10485",
         "by_os": {
-          "ubuntu": 231,
-          "windows": 250
+          "ubuntu": 233,
+          "windows": 252
         },
         "ov_version": "2026.2.1",
         "published_at": "2026-08-18",
-        "total": 481
+        "total": 485
       },
       {
         "build": "b10486",
@@ -2992,11 +2992,11 @@
         "build": "b10531",
         "by_os": {
           "ubuntu": 50,
-          "windows": 49
+          "windows": 50
         },
         "ov_version": "2026.3",
         "published_at": "2026-08-21",
-        "total": 99
+        "total": 100
       },
       {
         "build": "b10532",
@@ -3101,12 +3101,12 @@
       {
         "build": "b10566",
         "by_os": {
-          "ubuntu": 165,
-          "windows": 219
+          "ubuntu": 167,
+          "windows": 221
         },
         "ov_version": "2026.3",
         "published_at": "2026-08-21",
-        "total": 384
+        "total": 388
       },
       {
         "build": "b10567",
@@ -3451,12 +3451,12 @@
       {
         "build": "b10621",
         "by_os": {
-          "ubuntu": 203,
-          "windows": 388
+          "ubuntu": 205,
+          "windows": 390
         },
         "ov_version": "2026.3",
         "published_at": "2026-08-25",
-        "total": 591
+        "total": 595
       },
       {
         "build": "b10622",
@@ -3821,11 +3821,11 @@
         "build": "b10672",
         "by_os": {
           "ubuntu": 142,
-          "windows": 182
+          "windows": 183
         },
         "ov_version": "2026.3.1",
         "published_at": "2026-08-28",
-        "total": 324
+        "total": 325
       },
       {
         "build": "b10673",
@@ -4600,12 +4600,12 @@
       {
         "build": "b10764",
         "by_os": {
-          "ubuntu": 63,
+          "ubuntu": 64,
           "windows": 80
         },
         "ov_version": "2026.3.1",
         "published_at": "2026-09-02",
-        "total": 143
+        "total": 144
       },
       {
         "build": "b10766",
@@ -4890,12 +4890,12 @@
       {
         "build": "b10809",
         "by_os": {
-          "ubuntu": 288,
-          "windows": 428
+          "ubuntu": 290,
+          "windows": 430
         },
         "ov_version": "2026.3.1",
         "published_at": "2026-09-04",
-        "total": 716
+        "total": 720
       },
       {
         "build": "b10813",
@@ -5880,12 +5880,12 @@
       {
         "build": "b10964",
         "by_os": {
-          "ubuntu": 176,
-          "windows": 338
+          "ubuntu": 178,
+          "windows": 340
         },
         "ov_version": "2026.3.1",
         "published_at": "2026-09-14",
-        "total": 514
+        "total": 518
       },
       {
         "build": "b10969",
@@ -7110,12 +7110,12 @@
       {
         "build": "b11146",
         "by_os": {
-          "ubuntu": 176,
-          "windows": 342
+          "ubuntu": 178,
+          "windows": 344
         },
         "ov_version": "2026.4",
         "published_at": "2026-09-23",
-        "total": 518
+        "total": 522
       },
       {
         "build": "b11147",
@@ -8739,12 +8739,12 @@
       {
         "build": "b11368",
         "by_os": {
-          "ubuntu": 74,
+          "ubuntu": 75,
           "windows": 95
         },
         "ov_version": "2026.4",
         "published_at": "2026-10-03",
-        "total": 169
+        "total": 170
       },
       {
         "build": "b11370",
@@ -9189,12 +9189,12 @@
       {
         "build": "b11429",
         "by_os": {
-          "ubuntu": 88,
-          "windows": 176
+          "ubuntu": 90,
+          "windows": 178
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-10-05",
-        "total": 264
+        "total": 268
       },
       {
         "build": "b11430",
@@ -10389,12 +10389,12 @@
       {
         "build": "b11596",
         "by_os": {
-          "ubuntu": 25,
+          "ubuntu": 27,
           "windows": 28
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-10-13",
-        "total": 53
+        "total": 55
       },
       {
         "build": "b11597",
@@ -10749,12 +10749,12 @@
       {
         "build": "b11669",
         "by_os": {
-          "ubuntu": 1169,
-          "windows": 393
+          "ubuntu": 1171,
+          "windows": 395
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-10-15",
-        "total": 1562
+        "total": 1566
       },
       {
         "build": "b11671",
@@ -10870,11 +10870,11 @@
         "build": "b11690",
         "by_os": {
           "ubuntu": 68,
-          "windows": 65
+          "windows": 66
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-10-16",
-        "total": 133
+        "total": 134
       },
       {
         "build": "b11693",
@@ -11849,202 +11849,202 @@
       {
         "build": "b11823",
         "by_os": {
-          "ubuntu": 41,
-          "windows": 46
+          "ubuntu": 42,
+          "windows": 47
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-10-22",
-        "total": 87
+        "total": 89
       },
       {
         "build": "b11826",
         "by_os": {
-          "ubuntu": 47,
-          "windows": 48
-        },
-        "ov_version": "2026.4.1",
-        "published_at": "2026-10-22",
-        "total": 95
-      },
-      {
-        "build": "b11827",
-        "by_os": {
-          "ubuntu": 63,
-          "windows": 73
-        },
-        "ov_version": "2026.4.1",
-        "published_at": "2026-10-22",
-        "total": 136
-      },
-      {
-        "build": "b11828",
-        "by_os": {
-          "ubuntu": 42,
+          "ubuntu": 48,
           "windows": 49
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-10-22",
-        "total": 91
+        "total": 97
+      },
+      {
+        "build": "b11827",
+        "by_os": {
+          "ubuntu": 64,
+          "windows": 74
+        },
+        "ov_version": "2026.4.1",
+        "published_at": "2026-10-22",
+        "total": 138
+      },
+      {
+        "build": "b11828",
+        "by_os": {
+          "ubuntu": 43,
+          "windows": 50
+        },
+        "ov_version": "2026.4.1",
+        "published_at": "2026-10-22",
+        "total": 93
       },
       {
         "build": "b11829",
         "by_os": {
-          "ubuntu": 78,
-          "windows": 115
+          "ubuntu": 79,
+          "windows": 116
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-10-22",
-        "total": 193
+        "total": 195
       },
       {
         "build": "b11835",
         "by_os": {
-          "ubuntu": 43,
-          "windows": 54
+          "ubuntu": 44,
+          "windows": 55
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-10-23",
-        "total": 97
+        "total": 99
       },
       {
         "build": "b11836",
         "by_os": {
-          "ubuntu": 91,
-          "windows": 106
+          "ubuntu": 93,
+          "windows": 107
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-10-23",
-        "total": 197
+        "total": 200
       },
       {
         "build": "b11838",
         "by_os": {
-          "ubuntu": 287,
-          "windows": 128
+          "ubuntu": 288,
+          "windows": 129
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-10-23",
-        "total": 415
+        "total": 417
       },
       {
         "build": "b11840",
         "by_os": {
-          "ubuntu": 59,
-          "windows": 87
+          "ubuntu": 60,
+          "windows": 88
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-10-23",
-        "total": 146
+        "total": 148
       },
       {
         "build": "b11846",
         "by_os": {
-          "ubuntu": 52,
-          "windows": 57
+          "ubuntu": 53,
+          "windows": 58
+        },
+        "ov_version": "2026.4.1",
+        "published_at": "2026-10-24",
+        "total": 111
+      },
+      {
+        "build": "b11847",
+        "by_os": {
+          "ubuntu": 48,
+          "windows": 47
+        },
+        "ov_version": "2026.4.1",
+        "published_at": "2026-10-24",
+        "total": 95
+      },
+      {
+        "build": "b11848",
+        "by_os": {
+          "ubuntu": 43,
+          "windows": 47
+        },
+        "ov_version": "2026.4.1",
+        "published_at": "2026-10-24",
+        "total": 90
+      },
+      {
+        "build": "b11849",
+        "by_os": {
+          "ubuntu": 49,
+          "windows": 60
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-10-24",
         "total": 109
       },
       {
-        "build": "b11847",
-        "by_os": {
-          "ubuntu": 47,
-          "windows": 46
-        },
-        "ov_version": "2026.4.1",
-        "published_at": "2026-10-24",
-        "total": 93
-      },
-      {
-        "build": "b11848",
-        "by_os": {
-          "ubuntu": 42,
-          "windows": 46
-        },
-        "ov_version": "2026.4.1",
-        "published_at": "2026-10-24",
-        "total": 88
-      },
-      {
-        "build": "b11849",
-        "by_os": {
-          "ubuntu": 48,
-          "windows": 59
-        },
-        "ov_version": "2026.4.1",
-        "published_at": "2026-10-24",
-        "total": 107
-      },
-      {
         "build": "b11850",
         "by_os": {
-          "ubuntu": 42,
-          "windows": 46
+          "ubuntu": 43,
+          "windows": 47
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-10-24",
-        "total": 88
+        "total": 90
       },
       {
         "build": "b11851",
         "by_os": {
-          "ubuntu": 38,
-          "windows": 35
+          "ubuntu": 39,
+          "windows": 36
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-10-24",
-        "total": 73
+        "total": 75
       },
       {
         "build": "b11852",
         "by_os": {
-          "ubuntu": 50,
-          "windows": 70
+          "ubuntu": 51,
+          "windows": 71
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-10-24",
-        "total": 120
+        "total": 122
       },
       {
         "build": "b11853",
         "by_os": {
-          "ubuntu": 39,
-          "windows": 59
+          "ubuntu": 40,
+          "windows": 60
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-10-24",
-        "total": 98
+        "total": 100
       },
       {
         "build": "b11854",
         "by_os": {
-          "ubuntu": 20,
-          "windows": 25
+          "ubuntu": 21,
+          "windows": 26
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-10-24",
-        "total": 45
+        "total": 47
       },
       {
         "build": "b11856",
         "by_os": {
-          "ubuntu": 34,
-          "windows": 40
+          "ubuntu": 35,
+          "windows": 41
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-10-24",
-        "total": 74
+        "total": 76
       },
       {
         "build": "b11857",
         "by_os": {
-          "ubuntu": 19,
-          "windows": 16
+          "ubuntu": 20,
+          "windows": 17
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-10-24",
-        "total": 35
+        "total": 37
       },
       {
         "build": "b11858",
@@ -12260,11 +12260,11 @@
         "build": "b11884",
         "by_os": {
           "ubuntu": 46,
-          "windows": 43
+          "windows": 44
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-10-25",
-        "total": 89
+        "total": 90
       },
       {
         "build": "b11886",
@@ -12729,22 +12729,22 @@
       {
         "build": "b11960",
         "by_os": {
-          "ubuntu": 3088,
-          "windows": 226
+          "ubuntu": 3090,
+          "windows": 228
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-10-28",
-        "total": 3314
+        "total": 3318
       },
       {
         "build": "b11962",
         "by_os": {
-          "ubuntu": 45,
+          "ubuntu": 46,
           "windows": 63
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-10-28",
-        "total": 108
+        "total": 109
       },
       {
         "build": "b11963",
@@ -13648,12 +13648,12 @@
       {
         "build": "b12110",
         "by_os": {
-          "ubuntu": 188,
-          "windows": 306
+          "ubuntu": 190,
+          "windows": 308
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-11-04",
-        "total": 494
+        "total": 498
       },
       {
         "build": "b12114",
@@ -14418,12 +14418,12 @@
       {
         "build": "b12242",
         "by_os": {
-          "ubuntu": 57,
-          "windows": 79
+          "ubuntu": 58,
+          "windows": 80
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-11-10",
-        "total": 136
+        "total": 138
       },
       {
         "build": "b12243",
@@ -14809,21 +14809,21 @@
         "build": "b12317",
         "by_os": {
           "ubuntu": 72,
-          "windows": 77
+          "windows": 78
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-11-12",
-        "total": 149
+        "total": 150
       },
       {
         "build": "b12318",
         "by_os": {
           "ubuntu": 74,
-          "windows": 92
+          "windows": 94
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-11-12",
-        "total": 166
+        "total": 168
       },
       {
         "build": "b12319",
@@ -14978,12 +14978,12 @@
       {
         "build": "b12359",
         "by_os": {
-          "ubuntu": 658,
-          "windows": 851
+          "ubuntu": 660,
+          "windows": 854
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-11-13",
-        "total": 1509
+        "total": 1514
       },
       {
         "build": "b12360",
@@ -16338,12 +16338,12 @@
       {
         "build": "b12551",
         "by_os": {
-          "ubuntu": 28,
+          "ubuntu": 29,
           "windows": 24
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-11-19",
-        "total": 52
+        "total": 53
       },
       {
         "build": "b12552",
@@ -16938,12 +16938,12 @@
       {
         "build": "b12640",
         "by_os": {
-          "ubuntu": 21,
+          "ubuntu": 22,
           "windows": 18
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-11-23",
-        "total": 39
+        "total": 40
       },
       {
         "build": "b12641",
@@ -17039,11 +17039,11 @@
         "build": "b12650",
         "by_os": {
           "ubuntu": 50,
-          "windows": 57
+          "windows": 58
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-11-23",
-        "total": 107
+        "total": 108
       },
       {
         "build": "b12651",
@@ -17239,11 +17239,11 @@
         "build": "b12683",
         "by_os": {
           "ubuntu": 19,
-          "windows": 20
+          "windows": 22
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-11-24",
-        "total": 39
+        "total": 41
       },
       {
         "build": "b12686",
@@ -17538,12 +17538,12 @@
       {
         "build": "b12774",
         "by_os": {
-          "ubuntu": 163,
-          "windows": 481
+          "ubuntu": 165,
+          "windows": 484
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-11-26",
-        "total": 644
+        "total": 649
       },
       {
         "build": "b12776",
@@ -17598,12 +17598,12 @@
       {
         "build": "b12782",
         "by_os": {
-          "ubuntu": 14,
+          "ubuntu": 15,
           "windows": 13
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-11-26",
-        "total": 27
+        "total": 28
       },
       {
         "build": "b12784",
@@ -17648,12 +17648,12 @@
       {
         "build": "b12798",
         "by_os": {
-          "ubuntu": 15,
+          "ubuntu": 16,
           "windows": 12
         },
         "ov_version": "2026.4.1",
         "published_at": "2026-11-26",
-        "total": 27
+        "total": 28
       },
       {
         "build": "b12800",
@@ -18689,21 +18689,21 @@
         "build": "b12974",
         "by_os": {
           "ubuntu": 70,
-          "windows": 88
+          "windows": 89
         },
         "ov_version": "2026.5",
         "published_at": "2026-12-04",
-        "total": 158
+        "total": 159
       },
       {
         "build": "b12977",
         "by_os": {
-          "ubuntu": 506,
-          "windows": 672
+          "ubuntu": 512,
+          "windows": 676
         },
         "ov_version": "2026.5",
         "published_at": "2026-12-04",
-        "total": 1178
+        "total": 1188
       },
       {
         "build": "b12986",
@@ -19049,11 +19049,11 @@
         "build": "b13041",
         "by_os": {
           "ubuntu": 91,
-          "windows": 111
+          "windows": 112
         },
         "ov_version": "2026.5",
         "published_at": "2026-12-07",
-        "total": 202
+        "total": 203
       },
       {
         "build": "b13042",
@@ -19069,11 +19069,11 @@
         "build": "b13043",
         "by_os": {
           "ubuntu": 89,
-          "windows": 137
+          "windows": 138
         },
         "ov_version": "2026.5",
         "published_at": "2026-12-07",
-        "total": 226
+        "total": 227
       },
       {
         "build": "b13044",
@@ -19218,12 +19218,12 @@
       {
         "build": "b13069",
         "by_os": {
-          "ubuntu": 36,
+          "ubuntu": 37,
           "windows": 40
         },
         "ov_version": "2026.5",
         "published_at": "2026-12-08",
-        "total": 76
+        "total": 77
       },
       {
         "build": "b13070",
@@ -19418,22 +19418,22 @@
       {
         "build": "b13097",
         "by_os": {
-          "ubuntu": 61,
+          "ubuntu": 62,
           "windows": 72
         },
         "ov_version": "2026.5",
         "published_at": "2026-12-09",
-        "total": 133
+        "total": 134
       },
       {
         "build": "b13098",
         "by_os": {
-          "ubuntu": 68,
+          "ubuntu": 69,
           "windows": 131
         },
         "ov_version": "2026.5",
         "published_at": "2026-12-09",
-        "total": 199
+        "total": 200
       },
       {
         "build": "b13099",
@@ -19619,21 +19619,21 @@
         "build": "b13171",
         "by_os": {
           "ubuntu": 598,
-          "windows": 988
+          "windows": 989
         },
         "ov_version": "2026.5",
         "published_at": "2026-12-11",
-        "total": 1586
+        "total": 1587
       },
       {
         "build": "b13263",
         "by_os": {
-          "ubuntu": 35,
+          "ubuntu": 36,
           "windows": 61
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-14",
-        "total": 96
+        "total": 97
       },
       {
         "build": "b13264",
@@ -19799,11 +19799,11 @@
         "build": "b13341",
         "by_os": {
           "ubuntu": 8,
-          "windows": 5
+          "windows": 7
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-15",
-        "total": 13
+        "total": 15
       },
       {
         "build": "b13342",
@@ -19828,22 +19828,22 @@
       {
         "build": "b13344",
         "by_os": {
-          "ubuntu": 44,
-          "windows": 45
+          "ubuntu": 51,
+          "windows": 52
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-15",
-        "total": 89
+        "total": 103
       },
       {
         "build": "b13345",
         "by_os": {
           "ubuntu": 23,
-          "windows": 19
+          "windows": 21
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-15",
-        "total": 42
+        "total": 44
       },
       {
         "build": "b13346",
@@ -19968,12 +19968,12 @@
       {
         "build": "b13368",
         "by_os": {
-          "ubuntu": 270,
-          "windows": 288
+          "ubuntu": 322,
+          "windows": 324
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-16",
-        "total": 558
+        "total": 646
       },
       {
         "build": "b13369",
@@ -20028,12 +20028,12 @@
       {
         "build": "b13377",
         "by_os": {
-          "ubuntu": 17,
+          "ubuntu": 18,
           "windows": 16
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-16",
-        "total": 33
+        "total": 34
       },
       {
         "build": "b13378",
@@ -20048,12 +20048,12 @@
       {
         "build": "b13382",
         "by_os": {
-          "ubuntu": 18,
+          "ubuntu": 19,
           "windows": 18
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-16",
-        "total": 36
+        "total": 37
       },
       {
         "build": "b13385",
@@ -20338,12 +20338,12 @@
       {
         "build": "b13435",
         "by_os": {
-          "ubuntu": 190,
+          "ubuntu": 192,
           "windows": 225
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-17",
-        "total": 415
+        "total": 417
       },
       {
         "build": "b13465",
@@ -20359,11 +20359,11 @@
         "build": "b13467",
         "by_os": {
           "ubuntu": 32,
-          "windows": 36
+          "windows": 38
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-18",
-        "total": 68
+        "total": 70
       },
       {
         "build": "b13468",
@@ -20478,12 +20478,12 @@
       {
         "build": "b13508",
         "by_os": {
-          "ubuntu": 11,
+          "ubuntu": 12,
           "windows": 11
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-19",
-        "total": 22
+        "total": 23
       },
       {
         "build": "b13509",
@@ -20659,11 +20659,11 @@
         "build": "b13526",
         "by_os": {
           "ubuntu": 56,
-          "windows": 146
+          "windows": 149
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-19",
-        "total": 202
+        "total": 205
       },
       {
         "build": "b13527",
@@ -20978,12 +20978,12 @@
       {
         "build": "b13559",
         "by_os": {
-          "ubuntu": 58,
-          "windows": 114
+          "ubuntu": 59,
+          "windows": 116
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-20",
-        "total": 172
+        "total": 175
       },
       {
         "build": "b13560",
@@ -21028,12 +21028,12 @@
       {
         "build": "b13565",
         "by_os": {
-          "ubuntu": 29,
+          "ubuntu": 30,
           "windows": 53
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-21",
-        "total": 82
+        "total": 83
       },
       {
         "build": "b13566",
@@ -21129,11 +21129,11 @@
         "build": "b13580",
         "by_os": {
           "ubuntu": 8,
-          "windows": 16
+          "windows": 18
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-21",
-        "total": 24
+        "total": 26
       },
       {
         "build": "b13581",
@@ -21178,155 +21178,15 @@
       {
         "build": "b13588",
         "by_os": {
-          "ubuntu": 16,
-          "windows": 14
+          "ubuntu": 17,
+          "windows": 15
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-22",
-        "total": 30
+        "total": 32
       },
       {
         "build": "b13589",
-        "by_os": {
-          "ubuntu": 17,
-          "windows": 17
-        },
-        "ov_version": "2026.5.1",
-        "published_at": "2026-12-22",
-        "total": 34
-      },
-      {
-        "build": "b13590",
-        "by_os": {
-          "ubuntu": 14,
-          "windows": 14
-        },
-        "ov_version": "2026.5.1",
-        "published_at": "2026-12-22",
-        "total": 28
-      },
-      {
-        "build": "b13591",
-        "by_os": {
-          "ubuntu": 21,
-          "windows": 29
-        },
-        "ov_version": "2026.5.1",
-        "published_at": "2026-12-22",
-        "total": 50
-      },
-      {
-        "build": "b13593",
-        "by_os": {
-          "ubuntu": 21,
-          "windows": 25
-        },
-        "ov_version": "2026.5.1",
-        "published_at": "2026-12-22",
-        "total": 46
-      },
-      {
-        "build": "b13594",
-        "by_os": {
-          "ubuntu": 21,
-          "windows": 27
-        },
-        "ov_version": "2026.5.1",
-        "published_at": "2026-12-22",
-        "total": 48
-      },
-      {
-        "build": "b13595",
-        "by_os": {
-          "ubuntu": 36,
-          "windows": 52
-        },
-        "ov_version": "2026.5.1",
-        "published_at": "2026-12-22",
-        "total": 88
-      },
-      {
-        "build": "b13597",
-        "by_os": {
-          "ubuntu": 27,
-          "windows": 54
-        },
-        "ov_version": "2026.5.1",
-        "published_at": "2026-12-22",
-        "total": 81
-      },
-      {
-        "build": "b13598",
-        "by_os": {
-          "ubuntu": 40,
-          "windows": 52
-        },
-        "ov_version": "2026.5.1",
-        "published_at": "2026-12-22",
-        "total": 92
-      },
-      {
-        "build": "b13599",
-        "by_os": {
-          "ubuntu": 24,
-          "windows": 42
-        },
-        "ov_version": "2026.5.1",
-        "published_at": "2026-12-22",
-        "total": 66
-      },
-      {
-        "build": "b13602",
-        "by_os": {
-          "ubuntu": 18,
-          "windows": 34
-        },
-        "ov_version": "2026.5.1",
-        "published_at": "2026-12-22",
-        "total": 52
-      },
-      {
-        "build": "b13603",
-        "by_os": {
-          "ubuntu": 15,
-          "windows": 27
-        },
-        "ov_version": "2026.5.1",
-        "published_at": "2026-12-22",
-        "total": 42
-      },
-      {
-        "build": "b13604",
-        "by_os": {
-          "ubuntu": 26,
-          "windows": 66
-        },
-        "ov_version": "2026.5.1",
-        "published_at": "2026-12-22",
-        "total": 92
-      },
-      {
-        "build": "b13605",
-        "by_os": {
-          "ubuntu": 8,
-          "windows": 13
-        },
-        "ov_version": "2026.5.1",
-        "published_at": "2026-12-22",
-        "total": 21
-      },
-      {
-        "build": "b13608",
-        "by_os": {
-          "ubuntu": 6,
-          "windows": 16
-        },
-        "ov_version": "2026.5.1",
-        "published_at": "2026-12-22",
-        "total": 22
-      },
-      {
-        "build": "b13611",
         "by_os": {
           "ubuntu": 18,
           "windows": 18
@@ -21336,214 +21196,594 @@
         "total": 36
       },
       {
-        "build": "b13614",
+        "build": "b13590",
         "by_os": {
-          "ubuntu": 12,
-          "windows": 25
-        },
-        "ov_version": "2026.5.1",
-        "published_at": "2026-12-22",
-        "total": 37
-      },
-      {
-        "build": "b13623",
-        "by_os": {
-          "ubuntu": 11,
+          "ubuntu": 15,
           "windows": 15
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-22",
-        "total": 26
+        "total": 30
       },
       {
-        "build": "b13627",
+        "build": "b13591",
         "by_os": {
-          "ubuntu": 16,
-          "windows": 17
+          "ubuntu": 22,
+          "windows": 30
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-22",
-        "total": 33
+        "total": 52
       },
       {
-        "build": "b13628",
+        "build": "b13593",
         "by_os": {
-          "ubuntu": 16,
-          "windows": 22
-        },
-        "ov_version": "2026.5.1",
-        "published_at": "2026-12-22",
-        "total": 38
-      },
-      {
-        "build": "b13630",
-        "by_os": {
-          "ubuntu": 16,
-          "windows": 21
-        },
-        "ov_version": "2026.5.1",
-        "published_at": "2026-12-22",
-        "total": 37
-      },
-      {
-        "build": "b13633",
-        "by_os": {
-          "ubuntu": 21,
+          "ubuntu": 22,
           "windows": 26
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-22",
-        "total": 47
+        "total": 48
       },
       {
-        "build": "b13636",
+        "build": "b13594",
         "by_os": {
-          "ubuntu": 28,
+          "ubuntu": 22,
           "windows": 28
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-22",
+        "total": 50
+      },
+      {
+        "build": "b13595",
+        "by_os": {
+          "ubuntu": 37,
+          "windows": 54
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-22",
+        "total": 91
+      },
+      {
+        "build": "b13597",
+        "by_os": {
+          "ubuntu": 29,
+          "windows": 57
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-22",
+        "total": 86
+      },
+      {
+        "build": "b13598",
+        "by_os": {
+          "ubuntu": 41,
+          "windows": 53
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-22",
+        "total": 94
+      },
+      {
+        "build": "b13599",
+        "by_os": {
+          "ubuntu": 25,
+          "windows": 43
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-22",
+        "total": 68
+      },
+      {
+        "build": "b13602",
+        "by_os": {
+          "ubuntu": 20,
+          "windows": 36
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-22",
         "total": 56
       },
       {
-        "build": "b13637",
+        "build": "b13603",
         "by_os": {
-          "ubuntu": 23,
+          "ubuntu": 16,
+          "windows": 28
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-22",
+        "total": 44
+      },
+      {
+        "build": "b13604",
+        "by_os": {
+          "ubuntu": 26,
+          "windows": 67
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-22",
+        "total": 93
+      },
+      {
+        "build": "b13605",
+        "by_os": {
+          "ubuntu": 9,
+          "windows": 14
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-22",
+        "total": 23
+      },
+      {
+        "build": "b13608",
+        "by_os": {
+          "ubuntu": 8,
+          "windows": 17
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-22",
+        "total": 25
+      },
+      {
+        "build": "b13611",
+        "by_os": {
+          "ubuntu": 19,
+          "windows": 19
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-22",
+        "total": 38
+      },
+      {
+        "build": "b13614",
+        "by_os": {
+          "ubuntu": 14,
+          "windows": 26
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-22",
+        "total": 40
+      },
+      {
+        "build": "b13623",
+        "by_os": {
+          "ubuntu": 13,
+          "windows": 17
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-22",
+        "total": 30
+      },
+      {
+        "build": "b13627",
+        "by_os": {
+          "ubuntu": 18,
+          "windows": 21
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-22",
+        "total": 39
+      },
+      {
+        "build": "b13628",
+        "by_os": {
+          "ubuntu": 19,
+          "windows": 25
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-22",
+        "total": 44
+      },
+      {
+        "build": "b13630",
+        "by_os": {
+          "ubuntu": 19,
           "windows": 24
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-22",
-        "total": 47
+        "total": 43
+      },
+      {
+        "build": "b13633",
+        "by_os": {
+          "ubuntu": 26,
+          "windows": 31
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-22",
+        "total": 57
+      },
+      {
+        "build": "b13636",
+        "by_os": {
+          "ubuntu": 33,
+          "windows": 33
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-22",
+        "total": 66
+      },
+      {
+        "build": "b13637",
+        "by_os": {
+          "ubuntu": 28,
+          "windows": 29
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-22",
+        "total": 57
       },
       {
         "build": "b13638",
         "by_os": {
-          "ubuntu": 55,
-          "windows": 88
+          "ubuntu": 60,
+          "windows": 99
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-22",
-        "total": 143
+        "total": 159
       },
       {
         "build": "b13639",
         "by_os": {
-          "ubuntu": 17,
-          "windows": 18
+          "ubuntu": 22,
+          "windows": 21
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-23",
-        "total": 35
+        "total": 43
       },
       {
         "build": "b13640",
         "by_os": {
-          "ubuntu": 22,
+          "ubuntu": 28,
+          "windows": 27
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 55
+      },
+      {
+        "build": "b13641",
+        "by_os": {
+          "ubuntu": 20,
           "windows": 22
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 42
+      },
+      {
+        "build": "b13642",
+        "by_os": {
+          "ubuntu": 37,
+          "windows": 54
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 91
+      },
+      {
+        "build": "b13643",
+        "by_os": {
+          "ubuntu": 21,
+          "windows": 23
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-23",
         "total": 44
       },
       {
-        "build": "b13641",
-        "by_os": {
-          "ubuntu": 15,
-          "windows": 17
-        },
-        "ov_version": "2026.5.1",
-        "published_at": "2026-12-23",
-        "total": 32
-      },
-      {
-        "build": "b13642",
-        "by_os": {
-          "ubuntu": 29,
-          "windows": 43
-        },
-        "ov_version": "2026.5.1",
-        "published_at": "2026-12-23",
-        "total": 72
-      },
-      {
-        "build": "b13643",
-        "by_os": {
-          "ubuntu": 13,
-          "windows": 15
-        },
-        "ov_version": "2026.5.1",
-        "published_at": "2026-12-23",
-        "total": 28
-      },
-      {
         "build": "b13644",
         "by_os": {
-          "ubuntu": 11,
-          "windows": 14
+          "ubuntu": 20,
+          "windows": 22
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-23",
-        "total": 25
+        "total": 42
       },
       {
         "build": "b13645",
         "by_os": {
-          "ubuntu": 14,
-          "windows": 11
+          "ubuntu": 27,
+          "windows": 18
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-23",
-        "total": 25
+        "total": 45
       },
       {
         "build": "b13646",
         "by_os": {
-          "ubuntu": 8,
-          "windows": 11
-        },
-        "ov_version": "2026.5.1",
-        "published_at": "2026-12-23",
-        "total": 19
-      },
-      {
-        "build": "b13647",
-        "by_os": {
-          "ubuntu": 11,
-          "windows": 11
+          "ubuntu": 10,
+          "windows": 12
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-23",
         "total": 22
       },
       {
+        "build": "b13647",
+        "by_os": {
+          "ubuntu": 21,
+          "windows": 18
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 39
+      },
+      {
         "build": "b13648",
         "by_os": {
+          "ubuntu": 19,
+          "windows": 32
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 51
+      },
+      {
+        "build": "b13649",
+        "by_os": {
+          "ubuntu": 22,
+          "windows": 120
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 142
+      },
+      {
+        "build": "b13654",
+        "by_os": {
+          "ubuntu": 13,
+          "windows": 14
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 27
+      },
+      {
+        "build": "b13655",
+        "by_os": {
+          "ubuntu": 14,
+          "windows": 18
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 32
+      },
+      {
+        "build": "b13656",
+        "by_os": {
+          "ubuntu": 16,
+          "windows": 29
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 45
+      },
+      {
+        "build": "b13660",
+        "by_os": {
+          "ubuntu": 8,
+          "windows": 9
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 17
+      },
+      {
+        "build": "b13661",
+        "by_os": {
+          "ubuntu": 8,
+          "windows": 15
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 23
+      },
+      {
+        "build": "b13662",
+        "by_os": {
+          "ubuntu": 11,
+          "windows": 13
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 24
+      },
+      {
+        "build": "b13663",
+        "by_os": {
           "ubuntu": 10,
-          "windows": 21
+          "windows": 14
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 24
+      },
+      {
+        "build": "b13664",
+        "by_os": {
+          "ubuntu": 6,
+          "windows": 7
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 13
+      },
+      {
+        "build": "b13665",
+        "by_os": {
+          "ubuntu": 41,
+          "windows": 38
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 79
+      },
+      {
+        "build": "b13666",
+        "by_os": {
+          "ubuntu": 8,
+          "windows": 6
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 14
+      },
+      {
+        "build": "b13667",
+        "by_os": {
+          "ubuntu": 9,
+          "windows": 10
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 19
+      },
+      {
+        "build": "b13668",
+        "by_os": {
+          "ubuntu": 13,
+          "windows": 16
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 29
+      },
+      {
+        "build": "b13669",
+        "by_os": {
+          "ubuntu": 16,
+          "windows": 15
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-23",
         "total": 31
       },
       {
-        "build": "b13649",
+        "build": "b13671",
         "by_os": {
-          "ubuntu": 13,
-          "windows": 109
+          "ubuntu": 19,
+          "windows": 18
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-23",
-        "total": 122
+        "total": 37
       },
       {
-        "build": "b13654",
+        "build": "b13672",
         "by_os": {
-          "ubuntu": 0,
-          "windows": 0
+          "ubuntu": 17,
+          "windows": 22
         },
         "ov_version": "2026.5.1",
         "published_at": "2026-12-23",
-        "total": 0
+        "total": 39
+      },
+      {
+        "build": "b13673",
+        "by_os": {
+          "ubuntu": 24,
+          "windows": 30
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 54
+      },
+      {
+        "build": "b13675",
+        "by_os": {
+          "ubuntu": 27,
+          "windows": 22
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 49
+      },
+      {
+        "build": "b13676",
+        "by_os": {
+          "ubuntu": 33,
+          "windows": 29
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 62
+      },
+      {
+        "build": "b13677",
+        "by_os": {
+          "ubuntu": 26,
+          "windows": 24
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 50
+      },
+      {
+        "build": "b13678",
+        "by_os": {
+          "ubuntu": 31,
+          "windows": 58
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-23",
+        "total": 89
+      },
+      {
+        "build": "b13679",
+        "by_os": {
+          "ubuntu": 21,
+          "windows": 29
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-24",
+        "total": 50
+      },
+      {
+        "build": "b13680",
+        "by_os": {
+          "ubuntu": 24,
+          "windows": 31
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-24",
+        "total": 55
+      },
+      {
+        "build": "b13681",
+        "by_os": {
+          "ubuntu": 39,
+          "windows": 54
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-24",
+        "total": 93
+      },
+      {
+        "build": "b13682",
+        "by_os": {
+          "ubuntu": 12,
+          "windows": 20
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-24",
+        "total": 32
+      },
+      {
+        "build": "b13683",
+        "by_os": {
+          "ubuntu": 43,
+          "windows": 89
+        },
+        "ov_version": "2026.5.1",
+        "published_at": "2026-12-24",
+        "total": 132
       },
       {
         "build": "b8338",
@@ -22808,11 +23048,11 @@
       {
         "build": "b8605",
         "by_os": {
-          "ubuntu": 46
+          "ubuntu": 47
         },
         "ov_version": "2026.0",
         "published_at": "2026-03-31",
-        "total": 46
+        "total": 47
       },
       {
         "build": "b8606",
@@ -25652,11 +25892,11 @@
       {
         "build": "b9050",
         "by_os": {
-          "ubuntu": 87
+          "ubuntu": 88
         },
         "ov_version": "2026.0",
         "published_at": "2026-05-07",
-        "total": 87
+        "total": 88
       },
       {
         "build": "b9055",
@@ -31231,13 +31471,6 @@
     ],
     "trend": [
       {
-        "date": "2026-10-25",
-        "linux": 769,
-        "ov_version": "2026.4.1",
-        "total": 1649,
-        "windows": 880
-      },
-      {
         "date": "2026-10-26",
         "linux": 565,
         "ov_version": "2026.4.1",
@@ -31253,10 +31486,10 @@
       },
       {
         "date": "2026-10-28",
-        "linux": 3820,
+        "linux": 3823,
         "ov_version": "2026.4.1",
-        "total": 4979,
-        "windows": 1159
+        "total": 4984,
+        "windows": 1161
       },
       {
         "date": "2026-10-29",
@@ -31302,10 +31535,10 @@
       },
       {
         "date": "2026-11-04",
-        "linux": 1063,
+        "linux": 1065,
         "ov_version": "2026.4.1",
-        "total": 2315,
-        "windows": 1252
+        "total": 2319,
+        "windows": 1254
       },
       {
         "date": "2026-11-05",
@@ -31344,10 +31577,10 @@
       },
       {
         "date": "2026-11-10",
-        "linux": 716,
+        "linux": 717,
         "ov_version": "2026.4.1",
-        "total": 1551,
-        "windows": 835
+        "total": 1553,
+        "windows": 836
       },
       {
         "date": "2026-11-11",
@@ -31360,15 +31593,15 @@
         "date": "2026-11-12",
         "linux": 878,
         "ov_version": "2026.4.1",
-        "total": 1785,
-        "windows": 907
+        "total": 1788,
+        "windows": 910
       },
       {
         "date": "2026-11-13",
-        "linux": 1789,
+        "linux": 1791,
         "ov_version": "2026.4.1",
-        "total": 3528,
-        "windows": 1739
+        "total": 3533,
+        "windows": 1742
       },
       {
         "date": "2026-11-14",
@@ -31407,9 +31640,9 @@
       },
       {
         "date": "2026-11-19",
-        "linux": 656,
+        "linux": 657,
         "ov_version": "2026.4.1",
-        "total": 1512,
+        "total": 1513,
         "windows": 856
       },
       {
@@ -31435,17 +31668,17 @@
       },
       {
         "date": "2026-11-23",
-        "linux": 607,
+        "linux": 608,
         "ov_version": "2026.4.1",
-        "total": 1358,
-        "windows": 751
+        "total": 1360,
+        "windows": 752
       },
       {
         "date": "2026-11-24",
         "linux": 720,
         "ov_version": "2026.4.1",
-        "total": 1601,
-        "windows": 881
+        "total": 1603,
+        "windows": 883
       },
       {
         "date": "2026-11-25",
@@ -31456,10 +31689,10 @@
       },
       {
         "date": "2026-11-26",
-        "linux": 635,
+        "linux": 639,
         "ov_version": "2026.4.1",
-        "total": 1659,
-        "windows": 1024
+        "total": 1666,
+        "windows": 1027
       },
       {
         "date": "2026-11-27",
@@ -31519,10 +31752,10 @@
       },
       {
         "date": "2026-12-04",
-        "linux": 1124,
+        "linux": 1130,
         "ov_version": "2026.5",
-        "total": 2581,
-        "windows": 1457
+        "total": 2592,
+        "windows": 1462
       },
       {
         "date": "2026-12-05",
@@ -31542,21 +31775,21 @@
         "date": "2026-12-07",
         "linux": 750,
         "ov_version": "2026.5",
-        "total": 1651,
-        "windows": 901
+        "total": 1653,
+        "windows": 903
       },
       {
         "date": "2026-12-08",
-        "linux": 523,
+        "linux": 524,
         "ov_version": "2026.5",
-        "total": 1268,
+        "total": 1269,
         "windows": 745
       },
       {
         "date": "2026-12-09",
-        "linux": 1691,
+        "linux": 1693,
         "ov_version": "2026.5",
-        "total": 3726,
+        "total": 3728,
         "windows": 2035
       },
       {
@@ -31570,78 +31803,85 @@
         "date": "2026-12-11",
         "linux": 917,
         "ov_version": "2026.5",
-        "total": 2310,
-        "windows": 1393
+        "total": 2311,
+        "windows": 1394
       },
       {
         "date": "2026-12-14",
-        "linux": 273,
+        "linux": 274,
         "ov_version": "2026.5.1",
-        "total": 677,
+        "total": 678,
         "windows": 404
       },
       {
         "date": "2026-12-15",
-        "linux": 670,
+        "linux": 677,
         "ov_version": "2026.5.1",
-        "total": 1460,
-        "windows": 790
+        "total": 1478,
+        "windows": 801
       },
       {
         "date": "2026-12-16",
-        "linux": 694,
+        "linux": 748,
         "ov_version": "2026.5.1",
-        "total": 1474,
-        "windows": 780
+        "total": 1564,
+        "windows": 816
       },
       {
         "date": "2026-12-17",
-        "linux": 1085,
+        "linux": 1087,
         "ov_version": "2026.5.1",
-        "total": 2370,
+        "total": 2372,
         "windows": 1285
       },
       {
         "date": "2026-12-18",
         "linux": 113,
         "ov_version": "2026.5.1",
-        "total": 257,
-        "windows": 144
+        "total": 259,
+        "windows": 146
       },
       {
         "date": "2026-12-19",
-        "linux": 666,
+        "linux": 667,
         "ov_version": "2026.5.1",
-        "total": 1568,
-        "windows": 902
+        "total": 1572,
+        "windows": 905
       },
       {
         "date": "2026-12-20",
-        "linux": 560,
+        "linux": 561,
         "ov_version": "2026.5.1",
-        "total": 1355,
-        "windows": 795
+        "total": 1358,
+        "windows": 797
       },
       {
         "date": "2026-12-21",
-        "linux": 277,
+        "linux": 278,
         "ov_version": "2026.5.1",
-        "total": 687,
-        "windows": 410
+        "total": 690,
+        "windows": 412
       },
       {
         "date": "2026-12-22",
-        "linux": 541,
+        "linux": 591,
         "ov_version": "2026.5.1",
-        "total": 1322,
-        "windows": 781
+        "total": 1431,
+        "windows": 840
       },
       {
         "date": "2026-12-23",
-        "linux": 163,
+        "linux": 597,
         "ov_version": "2026.5.1",
-        "total": 455,
-        "windows": 292
+        "total": 1373,
+        "windows": 776
+      },
+      {
+        "date": "2026-12-24",
+        "linux": 139,
+        "ov_version": "2026.5.1",
+        "total": 362,
+        "windows": 223
       }
     ]
   },
@@ -31649,7 +31889,7 @@
   "summary": {
     "leading_backend": "CUDA",
     "leading_backend_share": 47.4,
-    "openvino_downloads": 331103,
-    "total_downloads": 22132232
+    "openvino_downloads": 330909,
+    "total_downloads": 22402168
   }
 }
